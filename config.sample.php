@@ -22,13 +22,13 @@ return [
   // ── закрытые каналы с курсом: свой на каждый тариф
   'course_links' => [
     '1' => 'https://t.me/+Z13BuLV0GxA4NGFi',   // Ученик, 2 490
-    '2' => 'https://t.me/+CqTPDvAG5uNmYjYy',   // Клодун, 4 900
+    '2' => 'https://t.me/+CqTPDvAG5uNmYjYy',   // Клодун, 4 990
   ],
   'support_tg'   => 'https://t.me/dimasterrr',
 
   // ── тарифы: id => [название, цена в рублях]
   'tariffs' => [
     '1' => ['name' => 'Клодовство · Ученик',  'price' => 2490],
-    '2' => ['name' => 'Клодовство · Клодун',  'price' => 4900],
+    '2' => ['name' => 'Клодовство · Клодун',  'price' => 4990],
   ],
 ];

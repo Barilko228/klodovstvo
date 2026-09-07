@@ -41,7 +41,7 @@ if (!$ok && $order && !empty($order['paid'])) $ok = true;   // уведомле�
 // если в config.php задан course_links — он главнее.
 $channels = [
   '1' => 'https://t.me/+Z13BuLV0GxA4NGFi',   // Ученик, 2 490
-  '2' => 'https://t.me/+CqTPDvAG5uNmYjYy',   // Клодун, 4 900
+  '2' => 'https://t.me/+CqTPDvAG5uNmYjYy',   // Клодун, 4 990
 ];
 $tariff = (string)($order['tariff'] ?? '');
 $link = $c['course_links'][$tariff]
