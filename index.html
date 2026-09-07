@@ -582,6 +582,11 @@ h2 em{font-style:normal;color:var(--lime);text-shadow:0 0 40px rgba(212,255,0,.4
   line-height:1;margin-bottom:5px;
 }
 .tier .price small{font-size:.46em;letter-spacing:.16em;color:var(--muted);margin-left:6px;text-transform:uppercase}
+.tier .price .was{
+  font-family:var(--f-ui);font-size:.33em;font-weight:400;letter-spacing:.04em;
+  color:rgba(255,244,226,.46);text-decoration:line-through;text-decoration-thickness:1px;
+  margin-right:11px;vertical-align:.5em;white-space:nowrap;
+}
 .tier .note{font-size:11.5px;color:rgba(255,244,226,.42);margin-bottom:24px;min-height:1.4em}
 .tier ul{list-style:none;display:grid;gap:11px;margin-bottom:30px;flex:1;align-content:start}
 .tier ul li{position:relative;padding-left:20px;font-size:14px;line-height:1.55;color:rgba(255,244,226,.76);text-wrap:pretty}
@@ -1029,7 +1034,7 @@ footer{border-top:1px solid var(--line);padding:clamp(40px,5vw,60px) clamp(20px,
         <div class="rom">Посвящение I</div>
         <h3>Ученик</h3>
         <div class="who">Разобраться в Claude и&nbsp;снять с&nbsp;себя рутину</div>
-        <div class="price">4 990&nbsp;<small>₽</small></div>
+        <div class="price"><s class="was">4 990&nbsp;₽</s>2 490&nbsp;<small>₽</small></div>
         <div class="note">разово, доступ навсегда</div>
         <div class="count">10 <s>из 16 уроков</s></div>
         <div class="sum"><b>На выходе</b>Ты умеешь работать с&nbsp;Claude, и&nbsp;он&nbsp;снимает с&nbsp;тебя рутину.</div>
@@ -1052,7 +1057,7 @@ footer{border-top:1px solid var(--line);padding:clamp(40px,5vw,60px) clamp(20px,
         <div class="rom">Посвящение II</div>
         <h3>Клодун</h3>
         <div class="who">Полное делегирование: он&nbsp;делает, ты&nbsp;проверяешь</div>
-        <div class="price">9 990&nbsp;<small>₽</small></div>
+        <div class="price"><s class="was">9 990&nbsp;₽</s>4 900&nbsp;<small>₽</small></div>
         <div class="note">разово, доступ навсегда</div>
         <div class="count">16 <s>уроков, обе ступени</s></div>
         <div class="sum"><b>На выходе</b>Он делает продукт вместо тебя: визуал, сайты, сервисы и&nbsp;ролики. То, за&nbsp;что берут деньги.</div>
