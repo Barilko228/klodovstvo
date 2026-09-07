@@ -26,7 +26,9 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
       // банк не всегда возвращает номер заказа в адресе,
       // поэтому запоминаем его в браузере покупателя на сутки
       setcookie('kl_order', $r['order'], [
-        'expires' => time() + 86400, 'path' => '/', 'samesite' => 'Lax', 'secure' => !empty($_SERVER['HTTPS']),
+        // None + Secure: при возврате из банка методом POST браузер
+        // не отдаёт куку с Lax, и мы теряем номер заказа
+        'expires' => time() + 86400, 'path' => '/', 'samesite' => 'None', 'secure' => true,
       ]);
       header('Location: ' . $r['url']); exit;
     }

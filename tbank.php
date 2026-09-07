@@ -84,7 +84,9 @@ function create_payment(string $tariff, string $email, string $phone, string $na
     'Amount'          => $kop,
     'OrderId'         => $order,
     'Description'     => $t['name'],
-    'SuccessURL'      => $c['base_url'] . '/success.php',
+    // номер заказа вшит прямо в адрес возврата: банк отдаёт человека
+    // назад без параметров, а куку браузер может и не прислать
+    'SuccessURL'      => $c['base_url'] . '/success.php?o=' . $order,
     'FailURL'         => $c['base_url'] . '/fail.html',
     'NotificationURL' => $c['base_url'] . '/notify.php',
     'DATA' => [
