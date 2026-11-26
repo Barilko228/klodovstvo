@@ -4,9 +4,9 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>КЛОДОВСТВО — академия прикладной магии Claude</title>
-<meta name="description" content="Нейросети это не магия. Это клодовство. Курс Дмитрия Барилко по Claude: от установки до собственных сервисов, дизайна и монтажа.">
+<meta name="description" content="Нейросети это не магия. Это клодовство. Курс Дмитрия Барилко по Claude: от установки до собственных сервисов, дизайна и монтажа. Подходит и для ChatGPT, Codex, Cursor.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' fill='%23060907'/%3E%3Cpath fill='%23d4ff00' d='M12 1.4l1.6 6.1 4.3-4.4-2.6 5.7 6-1.4-5.4 3.1 5.4 3.1-6-1.4 2.6 5.7-4.3-4.4-1.6 6.1-1.6-6.1-4.3 4.4 2.6-5.7-6 1.4 5.4-3.1L2.7 7.4l6 1.4L6.1 3.1l4.3 4.4z'/%3E%3C/svg%3E">
-<meta property="og:title" content="КЛОДОВСТВО — курс по Claude">
+<meta property="og:title" content="КЛОДОВСТВО: курс по Claude и другим нейросетям">
 <meta property="og:description" content="Магия работы с Claude, при которой он становится твоим карманным помощником. 16 уроков от Дмитрия Барилко.">
 <meta property="og:type" content="website">
 <meta property="og:image" content="assets/hero.jpg">
@@ -192,6 +192,11 @@ h1.title{
   text-wrap:balance; /* без висячих слов в последней строке */
 }
 .lead em{font-style:normal;color:var(--lime);font-weight:500}
+.hero-also{
+  margin-top:14px;font-size:clamp(.82rem,1.3vw,.95rem);line-height:1.5;letter-spacing:.02em;
+  color:rgba(255,244,226,.62);max-width:46ch;text-wrap:balance;
+}
+.hero-also b{color:var(--parchment);font-weight:500}
 
 .hero-cta{display:flex;align-items:center;gap:clamp(14px,2.4vw,26px);margin-top:38px;flex-wrap:wrap;justify-content:center}
 .link-quiet{
@@ -662,7 +667,7 @@ footer{border-top:1px solid var(--line);padding:clamp(40px,5vw,60px) clamp(20px,
 <header class="topbar" id="topbar">
   <a href="#" class="brand">
     <svg class="spark" viewBox="0 0 24 24" aria-hidden="true"><path d="M12.00 12.00Q14.10 8.16 12.00 2.40Q9.90 8.16 12.00 12.00ZM12.00 12.00Q15.26 10.81 15.74 6.19Q11.73 8.54 12.00 12.00ZM12.00 12.00Q16.12 12.43 20.12 8.29Q14.38 8.61 12.00 12.00ZM12.00 12.00Q14.21 14.44 18.27 12.90Q14.81 10.28 12.00 12.00ZM12.00 12.00Q13.53 16.10 19.26 18.29Q16.28 12.93 12.00 12.00ZM12.00 12.00Q10.74 15.17 13.89 18.45Q14.77 13.99 12.00 12.00ZM12.00 12.00Q8.96 14.91 9.43 20.75Q12.99 16.09 12.00 12.00ZM12.00 12.00Q8.65 12.12 7.07 16.27Q11.40 15.30 12.00 12.00ZM12.00 12.00Q7.90 10.47 2.50 13.37Q8.50 14.63 12.00 12.00ZM12.00 12.00Q10.36 8.94 5.71 9.13Q8.61 12.76 12.00 12.00ZM12.00 12.00Q11.90 7.96 7.33 4.73Q8.36 10.23 12.00 12.00Z"/></svg>
-    <b>Клодовство</b><s class="brand-sub">курс по Claude</s>
+    <b>Клодовство</b><s class="brand-sub">курс по ИИ</s>
   </a>
   <nav class="nav">
     <a href="#who">Для кого</a>
@@ -684,10 +689,11 @@ footer{border-top:1px solid var(--line);padding:clamp(40px,5vw,60px) clamp(20px,
   <div class="side r"><u>XVI</u> уроков · <u>II</u> ступени</div>
 
   <div class="hero-inner">
-    <div class="eyebrow rise d1">Полный курс по Claude · 16 уроков с нуля</div>
+    <div class="eyebrow rise d1">Курс по Claude и другим нейросетям · 16 уроков с нуля</div>
     <h1 class="title rise d2">Клодовство</h1>
     <div class="rule rise d3"><s></s><b></b><s></s></div>
     <p class="lead rise d4"><em>Claude</em> забирает на&nbsp;себя операционку.<br>Ты занимаешься делом.</p>
+    <p class="hero-also rise d4">Всё из&nbsp;курса работает и&nbsp;в&nbsp;других нейросетях: <b>ChatGPT, Codex, Cursor</b> и&nbsp;не&nbsp;только</p>
     <div class="hero-cta rise d5">
       <a href="#tiers" class="btn"><span>Поступить в академию</span></a>
       <a href="#program" class="link-quiet">Смотреть программу</a>
@@ -754,217 +760,6 @@ footer{border-top:1px solid var(--line);padding:clamp(40px,5vw,60px) clamp(20px,
   </div>
 </section>
 
-<!-- ================= ДИСЦИПЛИНЫ ================= -->
-<section class="sec disc" id="program">
-  <div class="wrap">
-    <div class="sec-head reveal">
-      <div class="sec-label">Шестнадцать уроков</div>
-      <h2>Чему здесь учат</h2>
-      <p>Две ступени. Первая настраивает инструмент под тебя, вторая учит делать им&nbsp;вещи, за&nbsp;которые другие платят деньги. Жми на&nbsp;любой урок, там подробности.</p>
-    </div>
-
-    <div class="reveal">
-      <!-- ===== СТУПЕНЬ I ===== -->
-      <div class="stage-head">
-        <span class="rom">Ступень I</span>
-        <b>Claude под тебя</b>
-        <i>Есть в обоих тарифах</i>
-      </div>
-      <div class="lessons">
-
-        <details class="lesson"><summary><span class="no">I</span><span class="ttl"><b>Первый контакт</b><i>установка и доступ</i></span><span class="plus"></span></summary>
-          <div class="body">
-            <p>Начинаем с&nbsp;абсолютного нуля, будто ты&nbsp;это слово вчера впервые услышал.</p>
-            <ul>
-              <li>Регистрация и&nbsp;установка на&nbsp;компьютер</li>
-              <li>Как пользоваться с&nbsp;телефона</li>
-              <li>Какие есть варианты доступа и&nbsp;что делать с&nbsp;доступом из&nbsp;России</li>
-              <li>Подписка: за&nbsp;что платить и&nbsp;как оплатить</li>
-              <li>Перенос всего нажитого из&nbsp;ChatGPT</li>
-            </ul>
-            <p class="res">Claude стоит, доступ настроен, ничего не&nbsp;отваливается.</p>
-          </div></details>
-
-        <details class="lesson"><summary><span class="no">II</span><span class="ttl"><b>Узнавание</b><i>он знакомится с тобой</i></span><span class="plus"></span></summary>
-          <div class="body">
-            <p>Главная ошибка новичка: каждый раз объяснять нейросети всё заново.</p>
-            <ul>
-              <li>Как рассказать о&nbsp;себе, своей профессии и&nbsp;задачах</li>
-              <li>Настройка стиля общения под себя</li>
-              <li>Память: что он&nbsp;запоминает и&nbsp;как этим управлять</li>
-              <li>Экономия токенов, чтобы не&nbsp;жечь лимиты впустую</li>
-            </ul>
-            <p class="res">Появляется твой Claude, который держит контекст твоей работы.</p>
-          </div></details>
-
-        <details class="lesson"><summary><span class="no">III</span><span class="ttl"><b>Артефакты</b><i>что внутри подписки</i></span><span class="plus"></span></summary>
-          <div class="body">
-            <p>Спокойно, без технической каши разбираем всё, что&nbsp;у&nbsp;тебя уже оплачено.</p>
-            <ul>
-              <li>Chat и&nbsp;модели: Opus, Sonnet и&nbsp;когда какая нужна</li>
-              <li>Режим Cowork</li>
-              <li>Режим Code: тот самый, которым собран этот сайт</li>
-              <li>Память, проекты, коннекторы, скиллы</li>
-            </ul>
-            <p class="res">Ты понимаешь не&nbsp;только что&nbsp;это, а&nbsp;в&nbsp;какой ситуации это твой инструмент.</p>
-          </div></details>
-
-        <details class="lesson"><summary><span class="no">IV</span><span class="ttl"><b>Покои</b><i>отдельный мозг под задачу</i></span><span class="plus"></span></summary>
-          <div class="body">
-            <p>Проекты это самая полезная штука для регулярной работы. Создаём их&nbsp;под клиента, под направление, под контент, под исследование, под свой продукт.</p>
-            <ul>
-              <li>Какие знания туда загружать</li>
-              <li>Как организовать контекст, чтобы он&nbsp;не&nbsp;превращался в&nbsp;свалку</li>
-              <li>Как размножить один проект под десять клиентов</li>
-            </ul>
-            <p class="res">Первый собственный помощник, заточенный под одно конкретное дело.</p>
-          </div></details>
-
-        <details class="lesson"><summary><span class="no">V</span><span class="ttl"><b>Скиллы</b><i>настроил один раз</i></span><span class="plus"></span></summary>
-          <div class="body">
-            <p>Повторяемые инструкции: один раз объясняешь, как делать работу, дальше он&nbsp;делает её&nbsp;так всегда и&nbsp;без напоминаний.</p>
-            <ul>
-              <li>Что такое скиллы и&nbsp;чем отличаются от&nbsp;промта</li>
-              <li>Как собрать скилл под свою повторяющуюся задачу</li>
-            </ul>
-            <p class="res">Ты строишь не&nbsp;отдельные запросы, а&nbsp;процессы, которые работают сами.</p>
-          </div></details>
-
-        <details class="lesson"><summary><span class="no">VI</span><span class="ttl"><b>Связи</b><i>коннекторы</i></span><span class="plus"></span></summary>
-          <div class="body">
-            <p>Claude заходит внутрь программ, в&nbsp;которых ты&nbsp;и&nbsp;так каждый день сидишь.</p>
-            <ul>
-              <li>Документы и&nbsp;таблицы</li>
-              <li>Презентации, PowerPoint, Excel</li>
-              <li>Другие рабочие сервисы</li>
-            </ul>
-            <p class="res">Он перестаёт быть ещё одной вкладкой и&nbsp;становится частью рабочего стола.</p>
-          </div></details>
-
-        <details class="lesson"><summary><span class="no">VII</span><span class="ttl"><b>Фамильяр</b><i>работает по расписанию</i></span><span class="plus"></span></summary>
-          <div class="body">
-            <p>Schedule, Routine и&nbsp;запланированные задачи. Разбираем, какие регулярные дела можно отдать целиком.</p>
-            <ul>
-              <li>Регулярный анализ и&nbsp;мониторинг</li>
-              <li>Подготовка материалов к&nbsp;нужному часу</li>
-              <li>Повторяющиеся задачи без твоего участия</li>
-            </ul>
-            <p class="res">Переход от&nbsp;«я каждый раз прошу» к&nbsp;«он сам приходит с&nbsp;результатом».</p>
-          </div></details>
-
-        <details class="lesson"><summary><span class="no">VIII</span><span class="ttl"><b>Заклодинания</b><i>промты и постановка задачи</i></span><span class="plus"></span></summary>
-          <div class="body">
-            <p>Не магия. Нормальная постановка задачи. Почему у&nbsp;двух людей один и&nbsp;тот&nbsp;же Claude выдаёт совершенно разное.</p>
-            <ul>
-              <li>Как ставить задачу и&nbsp;какой давать контекст</li>
-              <li>Как объяснять желаемый результат и&nbsp;задавать ограничения</li>
-              <li>Как работать с&nbsp;примерами и&nbsp;улучшать ответ</li>
-              <li><b>Бонус:</b> база готовых заклодинаний под свои задачи</li>
-            </ul>
-            <p class="res">Ты управляешь качеством ответа, а&nbsp;не&nbsp;ищешь волшебную формулировку.</p>
-          </div></details>
-
-        <details class="lesson"><summary><span class="no">IX</span><span class="ttl"><b>Прорицание</b><i>анализ и исследования</i></span><span class="plus"></span></summary>
-          <div class="body">
-            <p>Теперь не&nbsp;просто спрашиваем, а&nbsp;исследуем.</p>
-            <ul>
-              <li>Поиск и&nbsp;обработка информации, разбор документов</li>
-              <li>Исследование целевой аудитории и&nbsp;конкурентов</li>
-              <li>Структурирование больших объёмов и&nbsp;поиск закономерностей</li>
-              <li>Подготовка выводов, с&nbsp;которыми можно идти работать</li>
-            </ul>
-            <p class="res">Он не&nbsp;только автор текстов, но&nbsp;и&nbsp;аналитик.</p>
-          </div></details>
-
-        <details class="lesson"><summary><span class="no">X</span><span class="ttl"><b>Своя лаборатория</b><i>собираем систему</i></span><span class="plus"></span></summary>
-          <div class="body">
-            <p>Финальная практика первой ступени. Берёшь одну настоящую задачу из&nbsp;своей работы и&nbsp;собираешь под неё связку: <b>проект, память, скиллы, промты, расписание и&nbsp;нужные сервисы.</b></p>
-            <p class="res">Не «я прошёл курс», а&nbsp;«вот задача, которую я&nbsp;теперь делаю быстрее».</p>
-          </div></details>
-
-      </div>
-
-      <!-- ===== СТУПЕНЬ II ===== -->
-      <div class="stage-head hot">
-        <span class="rom">Ступень II</span>
-        <b>У Claude появляются руки</b>
-        <i>Только в полной версии</i>
-      </div>
-      <div class="lessons">
-
-        <details class="lesson"><summary><span class="no">XI</span><span class="ttl"><b>Призыв</b><i>штаб для других нейронок</i></span><span class="plus"></span></summary>
-          <div class="body">
-            <p>Claude не&nbsp;обязан рисовать сам. Он управляет остальными.</p>
-            <ul>
-              <li>Разрабатывает концепцию и&nbsp;готовит ТЗ</li>
-              <li>Пишет промты другим нейросетям</li>
-              <li>Разбирает референсы и&nbsp;собирает структуру</li>
-              <li>Адаптирует один материал под разные форматы</li>
-            </ul>
-            <p class="res">Одна точка управления всем твоим набором инструментов.</p>
-          </div></details>
-
-        <details class="lesson"><summary><span class="no">XII</span><span class="ttl"><b>Иллюзии</b><i>дизайн без дизайнера</i></span><span class="plus"></span></summary>
-          <div class="body">
-            <p>Схема простая: идея, структура, визуальный язык, готовый материал.</p>
-            <ul>
-              <li>Карусели и&nbsp;визуал для соцсетей</li>
-              <li>Презентации и&nbsp;баннеры</li>
-              <li>PDF-гайды и&nbsp;лид-магниты</li>
-            </ul>
-            <p class="res">Ты делаешь визуал сам и&nbsp;не&nbsp;ждёшь, пока освободится дизайнер.</p>
-          </div></details>
-
-        <details class="lesson"><summary><span class="no">XIII</span><span class="ttl"><b>Личная печать</b><i>свой визуальный стиль</i></span><span class="plus"></span></summary>
-          <div class="body">
-            <p>Чтобы нейросеть выдавала не&nbsp;рандом, а&nbsp;узнаваемо твоё.</p>
-            <ul>
-              <li>Цвета, шрифты, композиция</li>
-              <li>Визуальные правила и&nbsp;референсы</li>
-              <li>Элементы фирменного стиля, собранные в&nbsp;систему</li>
-            </ul>
-            <p class="res">Базовая система стиля, которую можно применять повторно.</p>
-          </div></details>
-
-        <details class="lesson"><summary><span class="no">XIV</span><span class="ttl"><b>Врата</b><i>сайт целиком</i></span><span class="plus"></span></summary>
-          <div class="body">
-            <p>Весь путь от&nbsp;пустоты до&nbsp;живого адреса в&nbsp;интернете. Ровно так, как собран сайт, который ты&nbsp;сейчас читаешь.</p>
-            <ul>
-              <li>Как придумать структуру и&nbsp;сформулировать ТЗ</li>
-              <li>Как подготовить дизайн и&nbsp;собрать сайт</li>
-              <li>Как получить рабочий HTML</li>
-              <li>Как купить домен и&nbsp;опубликовать</li>
-            </ul>
-            <p class="res">Готовый сайт. И&nbsp;понимание, как делать следующие: лендинги, портфолио, страницы.</p>
-          </div></details>
-
-        <details class="lesson"><summary><span class="no">XV</span><span class="ttl"><b>Големы</b><i>вайбкодинг</i></span><span class="plus"></span></summary>
-          <div class="body">
-            <p>Идём дальше сайта. Ты объясняешь задачу, Claude превращает её&nbsp;в&nbsp;работающий инструмент.</p>
-            <ul>
-              <li>Простые приложения и&nbsp;трекеры</li>
-              <li>Планировщики и&nbsp;калькуляторы</li>
-              <li>Внутренние инструменты и&nbsp;небольшие сервисы под себя</li>
-            </ul>
-            <p class="res">Перестаёшь заказывать за&nbsp;деньги то, что&nbsp;собирается за&nbsp;вечер.</p>
-          </div></details>
-
-        <details class="lesson"><summary><span class="no">XVI</span><span class="ttl"><b>Оживление картин</b><i>монтаж видео</i></span><span class="plus"></span></summary>
-          <div class="body">
-            <p>Монтируем ролики прямо через Claude, без отдельной монтажной программы.</p>
-            <ul>
-              <li>Как подключить связку</li>
-              <li>Как поставить задачу и&nbsp;вносить правки</li>
-              <li>Как добиваться нужного результата без таймлайна</li>
-            </ul>
-            <p class="res">Видео собирается там&nbsp;же, где всё остальное.</p>
-          </div></details>
-
-      </div>
-    </div>
-  </div>
-</section>
-
 <!-- ================= БЫЛО / СТАНЕТ ================= -->
 <section class="sec shift">
   <div class="wrap">
@@ -996,6 +791,218 @@ footer{border-top:1px solid var(--line);padding:clamp(40px,5vw,60px) clamp(20px,
     </div>
   </div>
 </section>
+
+<!-- ================= ДИСЦИПЛИНЫ ================= -->
+<section class="sec disc" id="program">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="sec-label">Шестнадцать уроков</div>
+      <h2>Чему здесь учат</h2>
+      <p>Две ступени. Первая настраивает инструмент под тебя, вторая учит делать им&nbsp;вещи, за&nbsp;которые другие платят деньги. Жми на&nbsp;урок, чтобы увидеть, что внутри.</p>
+    </div>
+
+    <div class="reveal">
+      <!-- ===== СТУПЕНЬ I ===== -->
+      <div class="stage-head">
+        <span class="rom">Ступень I</span>
+        <b>Claude под тебя</b>
+        <i>Есть в обоих тарифах</i>
+      </div>
+      <div class="lessons">
+
+        <details class="lesson"><summary><span class="no">I</span><span class="ttl"><b>Регистрация, установка и&nbsp;доступ</b><i>Первый контакт</i></span><span class="plus"></span></summary>
+          <div class="body">
+            <p>Начинаем с&nbsp;абсолютного нуля, будто ты&nbsp;это слово вчера впервые услышал.</p>
+            <ul>
+              <li>Регистрация и&nbsp;установка на&nbsp;компьютер</li>
+              <li>Как пользоваться с&nbsp;телефона</li>
+              <li>Какие есть варианты доступа и&nbsp;что делать с&nbsp;доступом из&nbsp;России</li>
+              <li>Подписка: за&nbsp;что платить и&nbsp;как оплатить</li>
+              <li>Перенос всего нажитого из&nbsp;ChatGPT</li>
+            </ul>
+            <p class="res">Claude стоит, доступ настроен, ничего не&nbsp;отваливается.</p>
+          </div></details>
+
+        <details class="lesson"><summary><span class="no">II</span><span class="ttl"><b>Настройка под себя и память</b><i>Узнавание</i></span><span class="plus"></span></summary>
+          <div class="body">
+            <p>Главная ошибка новичка: каждый раз объяснять нейросети всё заново.</p>
+            <ul>
+              <li>Как рассказать о&nbsp;себе, своей профессии и&nbsp;задачах</li>
+              <li>Настройка стиля общения под себя</li>
+              <li>Память: что он&nbsp;запоминает и&nbsp;как этим управлять</li>
+              <li>Экономия токенов, чтобы не&nbsp;жечь лимиты впустую</li>
+            </ul>
+            <p class="res">Появляется твой Claude, который держит контекст твоей работы.</p>
+          </div></details>
+
+        <details class="lesson"><summary><span class="no">III</span><span class="ttl"><b>Что входит в подписку</b><i>Артефакты</i></span><span class="plus"></span></summary>
+          <div class="body">
+            <p>Спокойно, без технической каши разбираем всё, что&nbsp;у&nbsp;тебя уже оплачено.</p>
+            <ul>
+              <li>Chat и&nbsp;модели: Opus, Sonnet и&nbsp;когда какая нужна</li>
+              <li>Режим Cowork</li>
+              <li>Режим Code: тот самый, которым собран этот сайт</li>
+              <li>Память, проекты, коннекторы, скиллы</li>
+            </ul>
+            <p class="res">Ты понимаешь не&nbsp;только что&nbsp;это, а&nbsp;в&nbsp;какой ситуации это твой инструмент.</p>
+          </div></details>
+
+        <details class="lesson"><summary><span class="no">IV</span><span class="ttl"><b>Проекты под каждое дело</b><i>Покои</i></span><span class="plus"></span></summary>
+          <div class="body">
+            <p>Проекты это самая полезная штука для регулярной работы. Создаём их&nbsp;под клиента, под направление, под контент, под исследование, под свой продукт.</p>
+            <ul>
+              <li>Какие знания туда загружать</li>
+              <li>Как организовать контекст, чтобы он&nbsp;не&nbsp;превращался в&nbsp;свалку</li>
+              <li>Как размножить один проект под десять клиентов</li>
+            </ul>
+            <p class="res">Первый собственный помощник, заточенный под одно конкретное дело.</p>
+          </div></details>
+
+        <details class="lesson"><summary><span class="no">V</span><span class="ttl"><b>Скиллы: объяснил один раз</b><i>Скиллы</i></span><span class="plus"></span></summary>
+          <div class="body">
+            <p>Повторяемые инструкции: один раз объясняешь, как делать работу, дальше он&nbsp;делает её&nbsp;так всегда и&nbsp;без напоминаний.</p>
+            <ul>
+              <li>Что такое скиллы и&nbsp;чем отличаются от&nbsp;промта</li>
+              <li>Как собрать скилл под свою повторяющуюся задачу</li>
+            </ul>
+            <p class="res">Ты строишь не&nbsp;отдельные запросы, а&nbsp;процессы, которые работают сами.</p>
+          </div></details>
+
+        <details class="lesson"><summary><span class="no">VI</span><span class="ttl"><b>Подключение к&nbsp;документам и&nbsp;сервисам</b><i>Связи</i></span><span class="plus"></span></summary>
+          <div class="body">
+            <p>Claude заходит внутрь программ, в&nbsp;которых ты&nbsp;и&nbsp;так каждый день сидишь.</p>
+            <ul>
+              <li>Документы и&nbsp;таблицы</li>
+              <li>Презентации, PowerPoint, Excel</li>
+              <li>Другие рабочие сервисы</li>
+            </ul>
+            <p class="res">Он перестаёт быть ещё одной вкладкой и&nbsp;становится частью рабочего стола.</p>
+          </div></details>
+
+        <details class="lesson"><summary><span class="no">VII</span><span class="ttl"><b>Задачи по расписанию</b><i>Фамильяр</i></span><span class="plus"></span></summary>
+          <div class="body">
+            <p>Schedule, Routine и&nbsp;запланированные задачи. Разбираем, какие регулярные дела можно отдать целиком.</p>
+            <ul>
+              <li>Регулярный анализ и&nbsp;мониторинг</li>
+              <li>Подготовка материалов к&nbsp;нужному часу</li>
+              <li>Повторяющиеся задачи без твоего участия</li>
+            </ul>
+            <p class="res">Переход от&nbsp;«я каждый раз прошу» к&nbsp;«он сам приходит с&nbsp;результатом».</p>
+          </div></details>
+
+        <details class="lesson"><summary><span class="no">VIII</span><span class="ttl"><b>Промты и постановка задачи</b><i>Заклодинания</i></span><span class="plus"></span></summary>
+          <div class="body">
+            <p>Не магия. Нормальная постановка задачи. Почему у&nbsp;двух людей один и&nbsp;тот&nbsp;же Claude выдаёт совершенно разное.</p>
+            <ul>
+              <li>Как ставить задачу и&nbsp;какой давать контекст</li>
+              <li>Как объяснять желаемый результат и&nbsp;задавать ограничения</li>
+              <li>Как работать с&nbsp;примерами и&nbsp;улучшать ответ</li>
+              <li><b>Бонус:</b> база готовых заклодинаний под свои задачи</li>
+            </ul>
+            <p class="res">Ты управляешь качеством ответа, а&nbsp;не&nbsp;ищешь волшебную формулировку.</p>
+          </div></details>
+
+        <details class="lesson"><summary><span class="no">IX</span><span class="ttl"><b>Анализ и исследования</b><i>Прорицание</i></span><span class="plus"></span></summary>
+          <div class="body">
+            <p>Теперь не&nbsp;просто спрашиваем, а&nbsp;исследуем.</p>
+            <ul>
+              <li>Поиск и&nbsp;обработка информации, разбор документов</li>
+              <li>Исследование целевой аудитории и&nbsp;конкурентов</li>
+              <li>Структурирование больших объёмов и&nbsp;поиск закономерностей</li>
+              <li>Подготовка выводов, с&nbsp;которыми можно идти работать</li>
+            </ul>
+            <p class="res">Он не&nbsp;только автор текстов, но&nbsp;и&nbsp;аналитик.</p>
+          </div></details>
+
+        <details class="lesson"><summary><span class="no">X</span><span class="ttl"><b>Собираем свою систему</b><i>Своя лаборатория</i></span><span class="plus"></span></summary>
+          <div class="body">
+            <p>Финальная практика первой ступени. Берёшь одну настоящую задачу из&nbsp;своей работы и&nbsp;собираешь под неё связку: <b>проект, память, скиллы, промты, расписание и&nbsp;нужные сервисы.</b></p>
+            <p class="res">Не «я прошёл курс», а&nbsp;«вот задача, которую я&nbsp;теперь делаю быстрее».</p>
+          </div></details>
+
+      </div>
+
+      <!-- ===== СТУПЕНЬ II ===== -->
+      <div class="stage-head hot">
+        <span class="rom">Ступень II</span>
+        <b>У Claude появляются руки</b>
+        <i>Только в полной версии</i>
+      </div>
+      <div class="lessons">
+
+        <details class="lesson"><summary><span class="no">XI</span><span class="ttl"><b>Claude управляет другими нейросетями</b><i>Призыв</i></span><span class="plus"></span></summary>
+          <div class="body">
+            <p>Claude не&nbsp;обязан рисовать сам. Он управляет остальными.</p>
+            <ul>
+              <li>Разрабатывает концепцию и&nbsp;готовит ТЗ</li>
+              <li>Пишет промты другим нейросетям</li>
+              <li>Разбирает референсы и&nbsp;собирает структуру</li>
+              <li>Адаптирует один материал под разные форматы</li>
+            </ul>
+            <p class="res">Одна точка управления всем твоим набором инструментов.</p>
+          </div></details>
+
+        <details class="lesson"><summary><span class="no">XII</span><span class="ttl"><b>Дизайн: карусели, презентации, PDF</b><i>Иллюзии</i></span><span class="plus"></span></summary>
+          <div class="body">
+            <p>Схема простая: идея, структура, визуальный язык, готовый материал.</p>
+            <ul>
+              <li>Карусели и&nbsp;визуал для соцсетей</li>
+              <li>Презентации и&nbsp;баннеры</li>
+              <li>PDF-гайды и&nbsp;лид-магниты</li>
+            </ul>
+            <p class="res">Ты делаешь визуал сам и&nbsp;не&nbsp;ждёшь, пока освободится дизайнер.</p>
+          </div></details>
+
+        <details class="lesson"><summary><span class="no">XIII</span><span class="ttl"><b>Свой фирменный стиль</b><i>Личная печать</i></span><span class="plus"></span></summary>
+          <div class="body">
+            <p>Чтобы нейросеть выдавала не&nbsp;рандом, а&nbsp;узнаваемо твоё.</p>
+            <ul>
+              <li>Цвета, шрифты, композиция</li>
+              <li>Визуальные правила и&nbsp;референсы</li>
+              <li>Элементы фирменного стиля, собранные в&nbsp;систему</li>
+            </ul>
+            <p class="res">Базовая система стиля, которую можно применять повторно.</p>
+          </div></details>
+
+        <details class="lesson"><summary><span class="no">XIV</span><span class="ttl"><b>Сайт от идеи до публикации</b><i>Врата</i></span><span class="plus"></span></summary>
+          <div class="body">
+            <p>Весь путь от&nbsp;пустоты до&nbsp;живого адреса в&nbsp;интернете. Ровно так, как собран сайт, который ты&nbsp;сейчас читаешь.</p>
+            <ul>
+              <li>Как придумать структуру и&nbsp;сформулировать ТЗ</li>
+              <li>Как подготовить дизайн и&nbsp;собрать сайт</li>
+              <li>Как получить рабочий HTML</li>
+              <li>Как купить домен и&nbsp;опубликовать</li>
+            </ul>
+            <p class="res">Готовый сайт. И&nbsp;понимание, как делать следующие: лендинги, портфолио, страницы.</p>
+          </div></details>
+
+        <details class="lesson"><summary><span class="no">XV</span><span class="ttl"><b>Свои приложения без кода</b><i>Големы</i></span><span class="plus"></span></summary>
+          <div class="body">
+            <p>Идём дальше сайта. Ты объясняешь задачу, Claude превращает её&nbsp;в&nbsp;работающий инструмент.</p>
+            <ul>
+              <li>Простые приложения и&nbsp;трекеры</li>
+              <li>Планировщики и&nbsp;калькуляторы</li>
+              <li>Внутренние инструменты и&nbsp;небольшие сервисы под себя</li>
+            </ul>
+            <p class="res">Перестаёшь заказывать за&nbsp;деньги то, что&nbsp;собирается за&nbsp;вечер.</p>
+          </div></details>
+
+        <details class="lesson"><summary><span class="no">XVI</span><span class="ttl"><b>Монтаж видео через Claude</b><i>Оживление картин</i></span><span class="plus"></span></summary>
+          <div class="body">
+            <p>Монтируем ролики прямо через Claude, без отдельной монтажной программы.</p>
+            <ul>
+              <li>Как подключить связку</li>
+              <li>Как поставить задачу и&nbsp;вносить правки</li>
+              <li>Как добиваться нужного результата без таймлайна</li>
+            </ul>
+            <p class="res">Видео собирается там&nbsp;же, где всё остальное.</p>
+          </div></details>
+
+      </div>
+    </div>
+  </div>
+</section>
+
 <!-- ================= НАСТАВНИК ================= -->
 <section class="sec master" id="master">
   <div class="wrap ms-grid">
@@ -1124,7 +1131,7 @@ footer{border-top:1px solid var(--line);padding:clamp(40px,5vw,60px) clamp(20px,
       Telegram <a href="https://t.me/dimasterrr" target="_blank" rel="noopener">@dimasterrr</a>
     </div>
 
-    <div class="ft-copy">© 2026 · Полный курс по Claude · собран в Claude Code, естественно</div>
+    <div class="ft-copy">© 2026 · Курс по Claude и не только · собран в Claude Code, естественно</div>
   </div>
 </footer>
 
